@@ -1,3 +1,4 @@
+// code1
 Character p1 = new warrior();
 Character p2 = new mage();
 p1.attack();
@@ -19,3 +20,24 @@ class mage : Character, IFlyable
 
 }
 interface IFlyable { void fly(); }
+
+
+// code2
+int[] prices = {38, 45, 876, 54};
+Array.Sort(prices);
+Array.Reverse(prices);
+
+foreach (int price in prices)
+{
+    Console.Write($"{prices},");
+
+    
+}
+
+var cities = new List<string> { "jaipur", "delhi", "mumbai" };
+Console.WriteLine($"totalcities{cities.Count}");
+foreach(string city in cities)
+{
+    Console.WriteLine($"-{city}");
+}
+
