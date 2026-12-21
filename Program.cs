@@ -38,6 +38,22 @@ var cities = new List<string> { "jaipur", "delhi", "mumbai" };
 Console.WriteLine($"totalcities{cities.Count}");
 foreach(string city in cities)
 {
+    Console.WriteLine($"-{city}");}
+cities.Add("surat");
+cities.Remove("delhi");
+foreach (string city in cities)
+{
     Console.WriteLine($"-{city}");
+}
+
+var StudentScore = new Dictionary<string, int>
+{
+    {"aarav",88},
+    {"pinky",84} };
+foreach(var entry in StudentScore)
+{
+    Console.WriteLine($"{entry.Key}:{entry.Value}");
+}
+
 }
 
